@@ -1311,6 +1311,7 @@ GameObject:
   - component: {fileID: 109148979}
   - component: {fileID: 109148978}
   - component: {fileID: 109148977}
+  - component: {fileID: 109148980}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1481,6 +1482,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &109148980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 109148976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &131568604
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,7 +1750,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 407861495}
   prompt: {fileID: 109148976}
-  openSound: {fileID: 157804234}
 --- !u!65 &157804232
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2070,6 +2084,7 @@ GameObject:
   - component: {fileID: 184585522}
   - component: {fileID: 184585521}
   - component: {fileID: 184585520}
+  - component: {fileID: 184585523}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2240,6 +2255,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &184585523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184585519}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &192567637
 GameObject:
   m_ObjectHideFlags: 0
@@ -7438,7 +7467,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 2119692903}
   prompt: {fileID: 864687107}
-  openSound: {fileID: 733093181}
 --- !u!4 &733093180 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3c188f660b09b6844a7b7bbfba6b37ed, type: 3}
@@ -8964,6 +8992,7 @@ GameObject:
   - component: {fileID: 864687110}
   - component: {fileID: 864687109}
   - component: {fileID: 864687108}
+  - component: {fileID: 864687111}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -9134,6 +9163,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &864687111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864687107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1001 &868799614
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9238,7 +9281,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 1838273249}
   prompt: {fileID: 1324470506}
-  openSound: {fileID: 882109867}
 --- !u!65 &882109865
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9373,6 +9415,7 @@ GameObject:
   - component: {fileID: 882373811}
   - component: {fileID: 882373810}
   - component: {fileID: 882373809}
+  - component: {fileID: 882373812}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -9543,6 +9586,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &882373812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882373808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &890412471
 GameObject:
   m_ObjectHideFlags: 0
@@ -9992,7 +10049,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 510349853}
   prompt: {fileID: 974931787}
-  openSound: {fileID: 948879503}
 --- !u!65 &948879505
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10100,6 +10156,7 @@ GameObject:
   - component: {fileID: 962356176}
   - component: {fileID: 962356175}
   - component: {fileID: 962356174}
+  - component: {fileID: 962356177}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -10270,6 +10327,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &962356177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 962356173}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &965112460
 GameObject:
   m_ObjectHideFlags: 0
@@ -10563,6 +10634,7 @@ GameObject:
   - component: {fileID: 974931788}
   - component: {fileID: 974931790}
   - component: {fileID: 974931789}
+  - component: {fileID: 974931791}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -10733,6 +10805,20 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &974931791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 974931787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &988822075
 GameObject:
   m_ObjectHideFlags: 0
@@ -12776,6 +12862,7 @@ GameObject:
   - component: {fileID: 1324470509}
   - component: {fileID: 1324470508}
   - component: {fileID: 1324470507}
+  - component: {fileID: 1324470510}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -12946,6 +13033,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1324470510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1324470506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &1332109270
 GameObject:
   m_ObjectHideFlags: 0
@@ -13614,14 +13715,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1374913295}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.957, y: 0.769, z: -4.484}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -5.028589, y: 0.769, z: -4.5276966}
   m_LocalScale: {x: 0.59341, y: 0.784919, z: 0.59341}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1489945201}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!143 &1374913302
 CharacterController:
   m_ObjectHideFlags: 0
@@ -15456,13 +15557,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1489945197}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.109536104, y: 0.7669582, z: 0.043814603}
   m_LocalScale: {x: 1.6851755, y: 1.2740167, z: 1.6851755}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1374913301}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1492502507
 GameObject:
   m_ObjectHideFlags: 0
@@ -17444,7 +17545,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 102867835}
   prompt: {fileID: 184585519}
-  openSound: {fileID: 1659302179}
 --- !u!65 &1659302177
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -22039,6 +22139,7 @@ GameObject:
   - component: {fileID: 1983117190}
   - component: {fileID: 1983117189}
   - component: {fileID: 1983117188}
+  - component: {fileID: 1983117191}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -22209,6 +22310,20 @@ RectTransform:
   m_AnchoredPosition: {x: 8.830449, y: 1.1574001}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1983117191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983117187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477d0985c28c28a4e93fe83d941bbde3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &1993787772
 GameObject:
   m_ObjectHideFlags: 0
@@ -23373,7 +23488,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 1374997522}
   prompt: {fileID: 962356173}
-  openSound: {fileID: 2045414046}
 --- !u!65 &2045414044
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -23958,7 +24072,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 165452995}
   prompt: {fileID: 1983117187}
-  openSound: {fileID: 2097852138}
 --- !u!65 &2097852136
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -24822,7 +24935,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Exhibit
   panel: {fileID: 1629526213}
   prompt: {fileID: 882373808}
-  openSound: {fileID: 2144117887}
 --- !u!65 &2144117885
 BoxCollider:
   m_ObjectHideFlags: 0
