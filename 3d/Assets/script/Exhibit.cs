@@ -1,10 +1,19 @@
+
 using UnityEngine;
- 
+
 public class Exhibit : MonoBehaviour
 {
-    public GameObject panel;     // ì´ ì‘í’ˆì˜ ìƒì„¸ ë³´ê¸° íŒ¨ë„
-    public GameObject prompt;    // ê°€ê¹Œì´ ê°€ë©´ ì¼œì§€ëŠ” E í‘œì‹œ
- 
+    public GameObject panel;     // ÀÌ ÀÛÇ°ÀÇ »ó¼¼ º¸±â ÆĞ³Î
+    public GameObject prompt;    // °¡±îÀÌ °¡¸é ÄÑÁö´Â E Ç¥½Ã
+    public AudioSource openSound; // ÆĞ³Î ¿©´Â ¼Ò¸®
+
     public void ShowPrompt(bool on)
-    {   if (prompt != null) prompt.SetActive(on);   }
+    {
+        if (prompt != null) prompt.SetActive(on);
+    }
+
+    public void PlaySound()
+    {
+        if (openSound != null) openSound.Play();
+    }
 }
